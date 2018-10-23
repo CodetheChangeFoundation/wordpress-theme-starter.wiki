@@ -27,8 +27,9 @@ Advanced Custom Fields, allows you to create fields in the Wordpress admin panel
 1. Create a true/false field which will allow the user the enable or disable the custom field
 2. Create the needed custom field, where conditional logic is turned on and the custom field is set to display when the true/false field is set to true
 3. Set the custom field to display on a specific page.
-4. Ensure custom field is displayed in Wordpress admin panel and input test content.
-5. Use ACF's API to programatically display content in index.php:
+4. Publish the custom field and ensure it is displayed in Wordpress admin panel. 
+5. Input test content.
+6. Use ACF's API to programatically display content in index.php:
 ``` php
 <?php
   if(!get_field('enable_content_box')):
