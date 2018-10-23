@@ -52,4 +52,13 @@ Advanced Custom Fields, allows you to create fields in the Wordpress admin panel
 ?>
 ```
 ## Using ACF In A Team Environment
+After you create a custom field, you must export it and include it in your code for other members on your team to view it.
+1. Go to _Custom Fields > Tools_ and under "Export Field Groups", pick your custom field.
+2. Click "Generate PHP"
+3. Copy and paste the generated code into your functions.php file. 
+<br/>**Note:** For better organization, create a new file for your custom field and import it into functions.php
+``` php
+require get_template_directory() . '/path/to/my_custom_field.php';
+```
 ## Next Steps
+Visit [ACF's full list of field types](https://www.advancedcustomfields.com/resources/#field-types) to see which ones will be useful for your theme.
