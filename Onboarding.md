@@ -4,11 +4,11 @@ Wordpress theme starter is a custom boilerplate made for Code the Change Foundat
 
 It comes with all the base files needed to start a custom theme as well as a folder structure to help keep your files organized. Also included are security patches for common Wordpress security holes.
 
-## :package: Prerequisites
+## Prerequisites
 * Make sure you have a local Wordpress site running on your machine
   * Local by Flywheel is the easiest and fastest way to get started. Visit this [link](https://local.getflywheel.com/) to download Flywheel.
 
-## :rocket: Quick start
+## Quick start
 1. Clone this repo into the Wordpress themes directory in your local Wordpress installation. This is located in wp-content/themes.
 
 ```bash
@@ -34,6 +34,6 @@ Text Domain: example
 
 3. Login to your Wordpress admin panel and go to appearance > themes and activate the theme you just created.
 
-## :trophy: Next steps
+## Next steps
 Now that you've activated the starter theme, any change made to the files in the theme will be reflected on the site.
 There are a number of resources you can visit to help you develop your custom theme, I would recommend [this](https://www.youtube.com/playlist?list=PLriKzYyLb28nUFbe0Y9d-19uVkOnhYxFE) YouTube series.
