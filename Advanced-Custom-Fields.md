@@ -1,10 +1,10 @@
-# Demo 1: Advanced Custom Fields (ACF)
+# Advanced Custom Fields (ACF)
 ## Why use ACF?
 ### Wordpress Functionality
 By default, when you create a new page, Wordpress gives the user 2 fields to input content: the title and the editor.
 <img src="https://github.com/CodetheChangeFoundation/wordpress-theme-starter/raw/master/assets/images/Demo_5.png" alt="test" width="800" height="auto">
 
-Using the default Wordpress loop, you can programatically display this content. In index.php write:
+Wordpress provides an API that can be used to get information stored their database. Using the default Wordpress loop, you can programatically display this content. In index.php write:
 ``` php
 <?php 
   if(have_posts()):
@@ -21,7 +21,7 @@ The default Wordpress fields will not be enough, if your theme requires sections
 Advanced Custom Fields, allows you to create fields in the Wordpress admin panel and provides a simple api that can be used to display the information.
 ## ACF Basics
 ### Getting Started
-1. Visit this the [Getting Started Guide](https://www.advancedcustomfields.com/resources/creating-a-field-group/) to learn the basics of creating up a custom field group.
+1. Visit the [Getting Started Guide](https://www.advancedcustomfields.com/resources/creating-a-field-group/) to learn the basics of creating up a custom field group.
 2. To add fields to your custom field group visit the [Field Settings Guide](https://www.advancedcustomfields.com/resources/field-settings/).
 ### Recommended ACF Structure
 1. Create a true/false field which will allow the user the enable or disable the custom field.
