@@ -44,7 +44,7 @@ Advanced Custom Fields, allows you to create fields in the Wordpress admin panel
 
 ``` php
 <?php
-  if(!get_field('enable_content_box')):
+  if(get_field('enable_content_box')):
     if(get_field('content_box')): ?>
       <p><?php echo get_field('content_box') ?></p>
     <?php endif;
