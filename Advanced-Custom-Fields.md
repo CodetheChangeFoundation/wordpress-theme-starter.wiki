@@ -1,4 +1,4 @@
-# Advanced Custom Fields (ACF)
+# Introduction to ACF
 ## Why use ACF?
 ### Wordpress Functionality
 By default, when you create a new page, Wordpress gives the user 2 fields to input content: the title and the editor.
