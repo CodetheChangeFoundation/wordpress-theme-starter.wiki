@@ -2,7 +2,7 @@
 ## Why use ACF?
 ### Wordpress Functionality
 By default, when you create a new page, Wordpress gives the user 2 fields to input content: the title and the editor.
-<img src="https://github.com/CodetheChangeFoundation/wordpress-theme-starter/raw/master/assets/images/Demo_5.png" alt="test" width="800" height="auto">
+<img src="https://user-images.githubusercontent.com/26951973/59138715-7b8a8300-8943-11e9-9094-4ac6f5ff5f69.png" alt="test" width="800" height="auto">
 
 Wordpress provides an API that can be used to get information stored their database. Using the default Wordpress loop, you can programatically display this content. In index.php write:
 ``` php
@@ -25,19 +25,19 @@ Advanced Custom Fields, allows you to create fields in the Wordpress admin panel
 2. To add fields to your custom field group visit the [Field Settings Guide](https://www.advancedcustomfields.com/resources/field-settings/).
 ### Recommended ACF Structure
 1. Create a true/false field which will allow the user the enable or disable the custom field.
-<br/><img src="https://github.com/CodetheChangeFoundation/wordpress-theme-starter/raw/master/assets/images/Demo_1.png" alt="test" width="800" height="auto">
+<br/><img src="https://user-images.githubusercontent.com/26951973/59138737-8fce8000-8943-11e9-8c9a-614d4f785ef7.png" alt="test" width="800" height="auto">
 <br/>
 
 2. Create the needed custom field, where conditional logic is turned on and the custom field is set to display when the true/false field is set to true.
-<br/><img src="https://github.com/CodetheChangeFoundation/wordpress-theme-starter/raw/master/assets/images/Demo_2.png" alt="test" width="800" height="auto">
+<br/><img src="https://user-images.githubusercontent.com/26951973/59138738-8fce8000-8943-11e9-93ee-74b11d075039.png" alt="test" width="800" height="auto">
 <br/>
 
 3. Set the custom field to display on a specific page.
-<br/><img src="https://github.com/CodetheChangeFoundation/wordpress-theme-starter/raw/master/assets/images/Demo_3.png" alt="test" width="800" height="auto">
+<br/><img src="https://user-images.githubusercontent.com/26951973/59138739-8fce8000-8943-11e9-84d1-4ca589c48460.png" alt="test" width="800" height="auto">
 <br/>
 
 4. Publish the custom field and ensure it is displayed in Wordpress admin panel.
-<br/><img src="https://github.com/CodetheChangeFoundation/wordpress-theme-starter/raw/master/assets/images/Demo_4.png" alt="test" width="800" height="auto">
+<br/><img src="https://user-images.githubusercontent.com/26951973/59138740-90671680-8943-11e9-87c1-adda863a95ef.png" alt="test" width="800" height="auto">
 <br/>
 
 5. Use ACF's API to programatically display content in index.php:
